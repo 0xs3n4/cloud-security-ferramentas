@@ -18,7 +18,7 @@ jobs:
     name: Links quebrados
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --max-retries 3 --accept 200,206,403,429 README.md
@@ -30,7 +30,7 @@ jobs:
     name: Repositórios arquivados ou parados
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: bash scripts/check-repos.sh README.md
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

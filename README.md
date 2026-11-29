@@ -233,8 +233,6 @@ O uso de credenciais roubadas para consumir modelos (LLMjacking, por exemplo no 
 | [CloudFoxable](https://github.com/BishopFox/cloudfoxable) | AWS | CTF montado via Terraform para aprender a encontrar caminhos de ataque com o CloudFox |
 | [AWSGoat](https://github.com/ine-labs/AWSGoat) | AWS | Infraestrutura AWS intencionalmente vulnerável para treinamento |
 | [iam-vulnerable](https://github.com/BishopFox/iam-vulnerable) | AWS | Playground de privilege escalation em IAM utilizando Terraform |
-| [Big IAM Challenge (Wiz)](https://bigiamchallenge.com/challenge/1) | AWS | Desafios práticos para testar habilidades em segurança de IAM |
-| [EKS Cluster Games (Wiz)](https://eksclustergames.com) | EKS | CTF de segurança em Kubernetes e EKS |
 | [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | K8s | Cluster Kubernetes intencionalmente vulnerável para aprendizado |
 | [Cloud Hunting Games](https://www.cloudhuntinggames.com) | AWS | CTF focado em Incident Response em ambientes cloud |
 | [Pwned Labs](https://pwnedlabs.io) | Multi | Laboratórios de Cloud Red Team e Blue Team em AWS, Azure e GCP (gratuitos e pagos) |
