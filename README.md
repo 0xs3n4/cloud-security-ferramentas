@@ -89,7 +89,8 @@ Ponto de partida para quem não sabe por onde começar. Cada ferramenta está de
 | [Cloudsplaining](https://github.com/salesforce/cloudsplaining) | AWS | Avaliação de políticas IAM da AWS, identificando violações de least privilege e gerando relatórios priorizados |
 | [Policy Sentry](https://github.com/salesforce/policy_sentry) | AWS | Geração de políticas IAM de menor privilégio, com escopo por ARN, a partir de templates simples em YAML |
 | [iamlive](https://github.com/iann0036/iamlive) | AWS | Gera políticas IAM a partir das chamadas reais feitas pelo AWS CLI ou SDKs, servindo de base para políticas de menor privilégio |
-| [IAMActionHunter](https://github.com/RhinoSecurityLabs/IAMActionHunter) | AWS | Consulta de ações IAM para investigar manualmente permissões com potencial ofensivo ou de privilege escalation |
+| [IAMActionHunter](https://github.com/RhinoSecurityLabs/IAMActionHunter) | AWS | Consulta de ações IAM para investigar manualmente permissões com potencial ofensivo ou de privilege escalation 
+| [AzureHound](https://github.com/SpecterOps/AzureHound) | Azure | Coletor de dados do Microsoft Entra ID/Azure para o BloodHound: mapeia usuários, grupos, roles e permissões para identificar caminhos de ataque e privilege escalation (uso ofensivo — somente em ambiente autorizado) |
 
 ---
 
